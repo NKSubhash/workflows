@@ -19,7 +19,7 @@ Do not use it to:
 - Claude Code with the skill installed (see [Installation](#installation)).
 - A local clone of the target repository with an `origin` remote.
 - A `development` branch (or a case variant such as `Development`) and a `master` branch (or `Master`) on `origin`.
-- Release branches named `release/...`. Version numbers in the branch name are used to match tags, for example `release/9.3.44_November_2026`.
+- Release branches named `release/...`. Version numbers in the branch name are used to match tags, for example `release/1.2.44_November_2026`.
 - Push access to `origin` for `development`, `master`, and tags.
 
 ## Installation
@@ -44,7 +44,7 @@ Type the command in the chat, with the repository name or full path:
 For example:
 
 ```text
-/release-merge stu_eu_cao_release
+/release-merge my-repo
 ```
 
 The skill only runs when you type `/release-merge` yourself. If it is triggered any other way, it stops without running any command.
@@ -69,8 +69,8 @@ If you pick **Cancel** at any point, the skill stops immediately and reports wha
 
 ### Tag selection
 
-- The skill looks for tags in the same version line first (the first number of the version, such as `9` for `9.3.44`).
-- It keeps the existing prefix, separators, capitalization, and number of version parts. For example, if `release/9.3.42_June_2026` became `ga_release_9.3.42`, the next tag follows that same pattern and drops the month and year.
+- The skill looks for tags in the same version line first (the first number of the version, such as `1` for `1.2.44`).
+- It keeps the existing prefix, separators, capitalization, and number of version parts. For example, if `release/1.2.42_June_2026` became `ga_release_1.2.42`, the next tag follows that same pattern and drops the month and year.
 - It never invents a version part or sequence number that the branch name and tag history do not both support.
 - Test, backup, temp, migration, and hotfix tags are ignored.
 
@@ -82,7 +82,6 @@ If you pick **Cancel** at any point, the skill stops immediately and reports wha
 - **Conflicts are reported, not resolved.** A merge conflict stops the run and shows `git status` output.
 - **Already-released branches are refused.** If the branch is already contained in `master`, there is nothing new to merge and the skill stops.
 - **Pre-approved commands only.** Each Git command is pre-approved by the skill. If Claude Code asks for approval of any other Git command, the skill stops.
-- **Special case.** For `ai_knowledgebase` (the shared workflow repository), the skill asks you to confirm before continuing.
 
 ## If the run stops partway
 
