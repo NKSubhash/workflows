@@ -24,14 +24,21 @@ Do not use it to:
 
 ## Installation
 
-Copy the skill folder into your Claude Code skills directory:
+Install it as a Claude Code plugin from the `workflows` marketplace. In a Claude Code session, run:
 
-```bash
-mkdir -p ~/.claude/skills/release-merge
-cp release-merge/SKILL.md ~/.claude/skills/release-merge/SKILL.md
+```text
+/plugin marketplace add NKSubhash/workflows
+/plugin install release-merge@workflows
 ```
 
-Start a new Claude Code session so the skill is loaded.
+Start a new Claude Code session so the skill is loaded. The skill is then available as `/release-merge`.
+
+To get a newer version later, run these in your shell:
+
+```bash
+claude plugin marketplace update workflows
+claude plugin update release-merge@workflows
+```
 
 ## Usage
 
@@ -113,7 +120,8 @@ Checked out now: <start, or master>
 
 ## Files
 
-- `SKILL.md` — the skill definition: instructions for Claude Code, allowed commands, and safety rules.
+- `.claude-plugin/plugin.json` — the plugin manifest: name, version, and description.
+- `skills/release-merge/SKILL.md` — the skill definition: instructions for Claude Code, allowed commands, and safety rules.
 - `README.md` — this document, for people.
 
 ## Troubleshooting
@@ -127,4 +135,4 @@ Checked out now: <start, or master>
 
 ## Maintenance
 
-If you change the allowed commands in `SKILL.md`, update the table and safety rules here to match. The pre-approved command list and the commands in the workflow must stay identical, because a changed command no longer matches its pre-approval.
+If you change the allowed commands in `skills/release-merge/SKILL.md`, update the table and safety rules here to match. The pre-approved command list and the commands in the workflow must stay identical, because a changed command no longer matches its pre-approval.

@@ -1,0 +1,9 @@
+{
+  "name": "release-merge",
+  "version": "1.0.0",
+  "description": "Merges a release/... branch into development and master, then creates an annotated release tag from the repository's tag history. Run on demand with /release-merge <repository>.",
+  "author": {
+    "name": "TWTAI Capstone Project"
+  },
+  "keywords": ["git", "release", "merge", "tag", "workflow"]
+}

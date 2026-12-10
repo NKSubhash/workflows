@@ -11,7 +11,7 @@ Written for: the person recording the two-minute demo of the release-merge skill
 
 ## Script
 
-1. **Start (0:00 to 0:15).** Say: "This is the release-merge skill. It merges a release branch into `development` and `master`, then tags the release." Show `release-merge/SKILL.md` briefly.
+1. **Start (0:00 to 0:15).** Say: "This is the release-merge skill. It merges a release branch into `development` and `master`, then tags the release." Show `release-merge/skills/release-merge/SKILL.md` briefly.
 2. **Run the command (0:15 to 0:30).** Type `/release-merge workflows`. Show the repository line the skill prints.
 3. **Choose the branch (0:30 to 0:45).** Show the list of release branches and their status. Pick the branch.
 4. **Choose the tag (0:45 to 1:00).** Show the summary of commits and files, and the suggested tag. Type or choose the tag.
