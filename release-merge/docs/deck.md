@@ -20,4 +20,4 @@ Written for: the workshop audience, who want the problem, a quick demo, and wher
 - **Gates:** stops on uncommitted changes, missing branches, already-released branches, existing tags, conflicts, and rejected pushes.
 - **Prompts:** the writer picks the release branch and the tag. No other questions are asked.
 - **Safety:** pushes only add commits. No force-push, no deletions.
-- **Repository:** `skills` on GitHub, folder `release-merge/`.
+- **Repository:** `workflows` on GitHub, folder `release-merge/`.

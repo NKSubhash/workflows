@@ -44,4 +44,4 @@ The writer types `/release-merge <repository>`. Running the skill is the signal 
 
 ## Source
 
-The skill is in `release-merge/SKILL.md` in the `skills` repository. Testing was done on that repository. See `release-merge/docs/recommendation.md` for the results and limits.
+The skill is in `release-merge/SKILL.md` in the `workflows` repository. Testing was done on that repository. See `release-merge/docs/recommendation.md` for the results and limits.
