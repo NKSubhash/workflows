@@ -4,7 +4,7 @@ Written for: the project team and the instructor reviewing the release-merge pro
 
 ## Problem
 
-Release branches are merged into `development` and `master` by hand. The merge can happen at the wrong time, and tags are chosen ad hoc, so releases are hard to trace.
+Release branches are merged into `development` and `master` by hand. In an AI-assisted documentation set up, it would be preferable to merge branches within the set up, rather than doing it the old-fashioned way.
 
 ## Users
 
