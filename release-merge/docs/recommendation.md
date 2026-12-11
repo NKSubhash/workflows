@@ -4,7 +4,7 @@ Written for: the project team and the instructor deciding whether to keep using 
 
 ## Recommendation
 
-**Continue.** Keep the skill as the standard way to merge a release branch into `development` and `master` and tag it. It has run end to end on the `workflows` repository, producing `test-1` and `test-2`, and its stop conditions have been checked against real branches and tags.
+Keep the skill as the standard way to merge a release branch into `development` and `master` and tag it. It has run end to end on the `workflows` repository, producing `test-1` and `test-2`, and its stop conditions have been checked against real branches and tags.
 
 Before wider use, add the checks and tests listed under "Next steps."
 
